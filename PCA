@@ -1,0 +1,12 @@
+from sklearn.decomposition import PCA
+from sklearn.preprocessing import StandardScaler
+from sklearn.datasets import load_iris
+
+iris = load_iris()
+x = StandardScaler().fit_transform(iris.data)
+
+pca = PCA(n_components=2)
+principalComponents = pca.fit_transform(x)
+
+print("original: ",x.shape)
+print("Reduced shape: ",principalComponents.shape)
