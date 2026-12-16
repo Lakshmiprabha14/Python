@@ -1,0 +1,14 @@
+from sklearn.cluster import KMeans
+x=np.array([
+    [20,25],
+    [22,28],
+    [25,30],
+    [60,65],
+    [62,68],
+    [65,70]])
+model=KMeans(n_clusters=2,
+             n_init=10,
+             random_state=42)
+model.fit(x)
+print("cluster:",model.labels_)
+print("centroids:",model.cluster_centers_)
