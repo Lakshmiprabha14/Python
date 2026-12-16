@@ -1,0 +1,10 @@
+from sklearn.tree import DecisionTreeClassifier
+
+x = [[500],[600],[650],[750],[800],[900]]
+y = [0,0,0,1,1,1]
+
+model = DecisionTreeClassifier(random_state=0)
+model.fit(x,y)
+
+result = model.predict([[700]])[0]
+print(result)
